@@ -11,14 +11,14 @@ const student1: Student = {
     firstName: "Tusnelde",
     lastName: "Endjala",
     age: 20,
-    location: "Endjala"
+    location: "Windhoek"
 };
 
 const student2: Student = {
     firstName: "Jane",
     lastName: "Smith",
     age: 22,
-    location: "Swakopmund"
+    location: "Otavi"
 };
 
 // Create students list array
